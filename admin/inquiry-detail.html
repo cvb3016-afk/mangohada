@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>문의 상세 | 망고하다 관리자</title>
+<link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+<main class="page">
+  <div class="container">
+    <a href="dashboard.html" class="field-hint">&larr; 대시보드로</a>
+
+    <div class="detail-card" id="inquiry-detail" style="margin-top: 16px;">
+      불러오는 중...
+    </div>
+
+    <form class="form-card" id="answer-form" style="margin-top: 24px;">
+      <div class="field">
+        <label for="answer">답변 작성</label>
+        <textarea id="answer" name="answer" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width: 100%;">답변 저장</button>
+      <div class="form-message hidden" id="form-message"></div>
+    </form>
+  </div>
+</main>
+
+<script type="module" src="../assets/js/admin-inquiry-detail.js"></script>
+</body>
+</html>

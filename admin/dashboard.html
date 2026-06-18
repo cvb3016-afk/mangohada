@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>관리자 대시보드 | 망고하다</title>
+<link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+<main class="page">
+  <div class="container">
+    <div class="admin-bar">
+      <h1 class="page-title" style="margin: 0;">관리자 대시보드</h1>
+      <button class="btn btn-secondary" id="logout-btn">로그아웃</button>
+    </div>
+
+    <div class="admin-tabs">
+      <button class="admin-tab active" data-panel="panel-inquiries">문의 관리</button>
+      <button class="admin-tab" data-panel="panel-notices">공지 관리</button>
+    </div>
+
+    <section id="panel-inquiries" class="admin-panel active">
+      <ul class="list" id="inquiry-list">
+        <li class="empty-state">불러오는 중...</li>
+      </ul>
+    </section>
+
+    <section id="panel-notices" class="admin-panel">
+      <form class="form-card" id="notice-form" style="margin-bottom: 32px;">
+        <div class="field">
+          <label for="notice-title">제목</label>
+          <input type="text" id="notice-title" name="title" required />
+        </div>
+        <div class="field">
+          <label for="notice-content">내용</label>
+          <textarea id="notice-content" name="content" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">공지 등록</button>
+      </form>
+
+      <ul class="list" id="notice-admin-list">
+        <li class="empty-state">불러오는 중...</li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<script type="module" src="../assets/js/admin-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>문의하기 | 망고하다</title>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">망고하다</a>
+    <ul class="nav-links">
+      <li><a href="index.html">홈</a></li>
+      <li><a href="notice.html">공지사항</a></li>
+      <li><a href="inquiry-write.html">문의하기</a></li>
+      <li><a href="inquiry-check.html">문의조회</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="page">
+  <div class="container">
+    <h1 class="page-title">문의하기</h1>
+    <p class="page-desc">회원가입 없이 문의를 남겨주세요. 입력하신 이름과 비밀번호로 답변을 확인할 수 있습니다.</p>
+
+    <form class="form-card" id="inquiry-form">
+      <div class="field">
+        <label for="name">이름</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+      <div class="field">
+        <label for="phone">연락처</label>
+        <input type="tel" id="phone" name="phone" placeholder="010-0000-0000" required />
+      </div>
+      <div class="field">
+        <label for="password">비밀번호</label>
+        <input type="password" id="password" name="password" minlength="4" required />
+        <p class="field-hint">문의 조회 시 사용됩니다. 4자리 이상 입력해주세요.</p>
+      </div>
+      <div class="field">
+        <label for="title">문의 제목</label>
+        <input type="text" id="title" name="title" required />
+      </div>
+      <div class="field">
+        <label for="content">문의 내용</label>
+        <textarea id="content" name="content" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" id="submit-btn" style="width: 100%;">문의 등록</button>
+      <div class="form-message hidden" id="form-message"></div>
+    </form>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">&copy; 2026 망고하다. All rights reserved.</div>
+</footer>
+
+<script type="module" src="assets/js/inquiry-write.js"></script>
+</body>
+</html>
